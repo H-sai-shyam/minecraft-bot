@@ -1,0 +1,92 @@
+{
+  "ironfarm": {
+    "x": 1077,
+    "y": 65,
+    "z": -869,
+    "dimension": "overworld"
+  },
+  "goldfarm": {
+    "x": 997,
+    "y": 253,
+    "z": -68,
+    "dimension": "nether"
+  },
+  "base": {
+    "x": 1200,
+    "y": 150,
+    "z": -500,
+    "dimension": "overworld"
+  },
+  "end": {
+    "x": 0,
+    "y": 69,
+    "z": 0,
+    "dimension": "end"
+  },
+  "meth": {
+    "x": 1269,
+    "y": 71,
+    "z": -655,
+    "dimension": "overworld"
+  },
+  "musashihouse": {
+    "x": 1131,
+    "y": 106,
+    "z": -463,
+    "dimension": "overworld"
+  },
+  "swordportal": {
+    "x": 1228,
+    "y": 63,
+    "z": -532,
+    "dimension": "overworld"
+  },
+  "baseportal": {
+    "x": 100,
+    "y": 129,
+    "z": -60,
+    "dimension": "nether"
+  },
+  "endportal": {
+    "x": 196,
+    "y": 128,
+    "z": -193,
+    "dimension": "nether"
+  },
+  "froglight": {
+    "x": 840,
+    "y": 128,
+    "z": -292,
+    "dimension": "nether"
+  },
+  "sandduper": {
+    "x": 608,
+    "y": 128,
+    "z": 64,
+    "dimension": "nether"
+  },
+  "raidfarm": {
+    "x": 1260,
+    "y": 160,
+    "z": -1060,
+    "dimension": "overworld"
+  },
+  "mobfarm": {
+    "x": 1379,
+    "y": 157,
+    "z": -761,
+    "dimension": "overworld"
+  },
+  "mobfarmb": {
+    "x": 1379,
+    "y": 158,
+    "z": -761,
+    "dimension": "overworld"
+  },
+  "ironfarmb": {
+    "x": 1081,
+    "y": 63,
+    "z": -872,
+    "dimension": "overworld"
+  }
+}

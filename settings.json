@@ -1,0 +1,17 @@
+{
+  "bot-account": {
+    "type": "offline",
+    "password": ""
+  },
+  "server": {
+    "ip": "serversarea51.aternos.me",
+    "port": 14620,
+    "version": "1.20.4"
+  },
+  "utils": {
+    "anti-afk": {
+      "enabled": true,
+      "sneak": true
+    }
+  }
+}
